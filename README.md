@@ -1,5 +1,7 @@
 # ccusage
 
+This is a copy of [ryoppippi/ccusage](https://github.com/ryoppippi/ccusage) (MIT). Original author: ryoppippi.
+
 > Claude Code 토큰 사용량 및 비용 분석 도구 - 한국어 버전
 
 ## 소개
